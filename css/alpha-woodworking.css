@@ -276,7 +276,7 @@ p {
   color: var(--wood-primary);
 }
 
-.nav-links a.active::after {
+.nav-links > li > a.active::after {
   content: '';
   position: absolute;
   bottom: 0;
@@ -285,6 +285,90 @@ p {
   height: 2px;
   background-color: var(--wood-primary);
   border-radius: 2px;
+}
+
+/* Dropdown Submenu */
+.nav-item-dropdown {
+  position: relative;
+}
+
+.nav-item-dropdown > a {
+  gap: 0.3rem;
+}
+
+.nav-caret {
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.nav-item-dropdown:hover .nav-caret,
+.nav-item-dropdown:focus-within .nav-caret {
+  transform: rotate(180deg);
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  min-width: 240px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--wood-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  list-style: none;
+  padding: 0.45rem;
+  z-index: 1100;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+}
+
+/* Hover bridge to prevent flicker between parent link and dropdown panel */
+.nav-dropdown-menu::before {
+  content: '';
+  position: absolute;
+  top: -0.75rem;
+  left: 0;
+  right: 0;
+  height: 0.75rem;
+}
+
+.nav-item-dropdown:hover .nav-dropdown-menu,
+.nav-item-dropdown:focus-within .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.nav-dropdown-menu li {
+  margin: 0;
+}
+
+.nav-dropdown-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.nav-dropdown-menu a:hover,
+.nav-dropdown-menu a.active {
+  background-color: var(--wood-soft);
+  color: var(--wood-primary);
+}
+
+.nav-dropdown-menu a.active::after {
+  display: none;
 }
 
 /* Header Action Buttons */
@@ -479,6 +563,36 @@ p {
   font-size: 0.875rem;
   color: var(--wood-primary);
   font-weight: 700;
+}
+
+.mobile-submenu {
+  list-style: none;
+  margin: 0.25rem 0 0.25rem 1rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--wood-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mobile-submenu a {
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.65rem 0.9rem;
+  min-height: 42px;
+  color: var(--wood-dark);
+  background: var(--wood-soft);
+  border-radius: var(--radius-sm);
+}
+
+.mobile-submenu a:hover,
+.mobile-submenu a.active {
+  background: var(--wood-primary);
+  color: #FFFFFF;
+}
+
+.mobile-submenu a.active::after {
+  color: #FFFFFF;
 }
 
 /* ==========================================================================
