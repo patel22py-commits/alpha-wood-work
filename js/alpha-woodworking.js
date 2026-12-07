@@ -887,6 +887,44 @@ const ALPHA_PROJECTS_DATA = [
       'Sand & Paint Details: Sand to 220 grit, paint runners candy-apple red, and stencil white snowflake patterns.',
       'Holiday Embellishment: Drape evergreen garland, tie the red velvet bow with brass bells, and display with pride!'
     ]
+  },
+  {
+    id: 'modern-firewood-storage-rack',
+    title: 'DIY Modern Firewood Storage Rack',
+    category: '16,000 Woodworking Plan',
+    categorySlug: 'diy-modern-firewood-storage-rack.html',
+    difficulty: 'Beginner – Intermediate',
+    time: '1 Weekend',
+    budget: '$160 – $320',
+    dimensions: '72" W × 72" H × 28" D (Two 30" Tiers)',
+    image: 'images/diy-modern-firewood-storage-rack.jpg',
+    pinImage: 'images/diy-modern-firewood-storage-rack.jpg',
+    excerpt: 'Weather-resistant two-tier cedar firewood storage rack with sloped metal roof, slatted airflow sides, complete cut list, and step-by-step assembly.',
+    keywords: 'modern firewood storage rack, firewood shed plans, diy wood rack, outdoor firewood shelter, cut list, 16000 woodworking plans',
+    materials: [
+      'Posts (4×4): 4 pcs – 72" × 3½" × 3½" (Pressure-Treated or Cedar)',
+      'Front Beams (2×4): 4 pcs – 72" × 3½" × 1½"',
+      'Side Frame (2×4): 4 pcs – 28" × 3½" × 1½"',
+      'Shelf Supports (2×4): 4 pcs – 68" × 3½" × 1½"',
+      'Slats (1×4): 14 pcs – 68" × 3½" × ¾"',
+      'Roof Rafters (2×4): 5 pcs – 28" × 3½" × 1½"',
+      'Roof Trim (1×4): 2 pcs – 72" × 3½" × ¾"',
+      'Roof Panel (Metal): 1 pc – 72" × 32"',
+      'L-Brackets (4–6) and Exterior Screws (2½" & 3")'
+    ],
+    tools: [
+      'Circular saw or miter saw',
+      'Cordless drill / driver',
+      'Measuring tape and carpenter square',
+      'Spirit level and clamps'
+    ],
+    steps: [
+      'Build the Base Frame: Create a strong & level 72" × 28" foundation.',
+      'Attach the Posts: Install 4×4 posts at each corner with L-brackets.',
+      'Add the Shelves & Slats: Install 68" supports and back/side 1×4 airflow slats.',
+      'Build the Sloped Roof: Add five 28" rafters, roof trim, and 72" × 32" metal roof panel.',
+      'Finish & Enjoy: Apply weather-resistant sealer and load your firewood!'
+    ]
   }
 
 ];
