@@ -791,6 +791,42 @@ const ALPHA_PROJECTS_DATA = [
       'Final assembly (test slides, alignment, and smooth operation).'
     ]
   },
+  {
+    id: 'mobile-power-tool-display-wall',
+    title: 'Mobile Power Tool Display Wall',
+    category: 'Space-Saving Projects',
+    categorySlug: 'mobile-power-tool-display-wall.html',
+    difficulty: 'Beginner – Intermediate',
+    time: '1 Weekend',
+    budget: '$140 – $260',
+    dimensions: '48" W × 20" D × 60" H (3 Shelves + Pegboard)',
+    image: 'images/mobile-power-tool-display-wall.jpg',
+    pinImage: 'images/mobile-power-tool-display-wall.jpg',
+    excerpt: 'Portable 48" W × 20" D × 60" H rolling power tool organizer with pegboard back panel, custom drill and saw holders, 3 lower storage shelves, and 4 locking casters.',
+    keywords: 'mobile power tool display wall, rolling tool cart, pegboard organizer, tool storage wall, workshop organizer, space saving workshop',
+    materials: [
+      'Back Panel (Pegboard): 1 pc – 48" × 60"',
+      'Base (¾" Plywood): 1 pc – 48" × 20"',
+      'Side Supports (2×4): 2 pcs – 57"',
+      'Shelves (¾" Plywood): 3 pcs – 46½" × 10"',
+      'Custom Wooden Tool Holders (As Needed)',
+      'Locking Casters (4), Wood & Framing Screws, Wood Glue & Brackets'
+    ],
+    tools: [
+      'Circular saw or miter saw',
+      'Cordless drill & driver bits',
+      'Measuring tape, carpenter square & clamps',
+      'Sander and pegboard hooks'
+    ],
+    steps: [
+      'Build a sturdy base frame (48" × 20") and add locking casters.',
+      'Install the side supports (2×4 × 57") and reinforce the joints.',
+      'Attach the pegboard back panel (48" × 60") securely to the frame.',
+      'Add the storage shelves (3 pcs – 46½" × 10") with strong screws.',
+      'Install tool holders (drills, saws, sanders, etc.) and accessory racks.',
+      'Final assembly! Organize your power tools, cases, and accessories.'
+    ]
+  },
 
   // ==========================================
   // 2. DIY FURNITURE
