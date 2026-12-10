@@ -827,6 +827,42 @@ const ALPHA_PROJECTS_DATA = [
       'Final assembly! Organize your power tools, cases, and accessories.'
     ]
   },
+  {
+    id: 'fold-away-clamp-and-assembly-table',
+    title: 'Fold-Away Clamp and Assembly Table',
+    category: 'Space-Saving Projects',
+    categorySlug: 'fold-away-clamp-and-assembly-table.html',
+    difficulty: 'Beginner – Intermediate',
+    time: '1 Weekend',
+    budget: '$150 – $280',
+    dimensions: '60" W × 30" D × 36" H (Open) | 60" × 18" Wall Panel',
+    image: 'images/fold-away-clamp-and-assembly-table.jpg',
+    pinImage: 'images/fold-away-clamp-and-assembly-table.jpg',
+    excerpt: 'Space-saving 60" × 30" clamping and assembly table with folding leg panels, locking braces, dog-hole tabletop, and wall-mounted clamp storage panel.',
+    keywords: 'fold away clamp and assembly table, folding workbench, clamping station, dog hole tabletop, wall clamp rack, space saving woodworking',
+    materials: [
+      'Top (Worktop, ¾" Plywood): 1 pc – 60" × 30"',
+      'Folding Leg Panels (¾" Plywood): 2 pcs – 34" × 27"',
+      'Support Rails (2×4): 2 pcs – 57"',
+      'Locking Braces (2×4): 4 pcs – Cut to Fit',
+      'Wall Storage Panel (¾" Plywood): 1 pc – 60" × 18"',
+      'Folding Hinges, Locking Braces / Pivot Brackets, Hardwood Edging, Screws & Wood Glue'
+    ],
+    tools: [
+      'Circular saw or track saw',
+      'Cordless drill & ¾" Forstner bit for dog holes',
+      'Jigsaw for leg carry handles',
+      'Measuring tape, square, clamps & sander'
+    ],
+    steps: [
+      'Prepare the tabletop (60" × 30") and drill dog holes (optional).',
+      'Build two folding leg panels (34" × 27").',
+      'Attach the support rails (2×4, 57") under the tabletop.',
+      'Install folding hinges and locking braces (4 total).',
+      'Build and mount the wall storage panel (60" × 18").',
+      'Test the table for stability (open & folded) and finalize the finish.'
+    ]
+  },
 
   // ==========================================
   // 2. DIY FURNITURE
