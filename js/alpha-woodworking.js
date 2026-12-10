@@ -756,6 +756,41 @@ const ALPHA_PROJECTS_DATA = [
       'Safety Inspection & Test: Verify latch engagement and test under gradual load.'
     ]
   },
+  {
+    id: 'sliding-hardware-organizer-cabinet',
+    title: 'Sliding Hardware Organizer Cabinet',
+    category: 'Space-Saving Projects',
+    categorySlug: 'sliding-hardware-organizer-cabinet.html',
+    difficulty: 'Beginner – Intermediate',
+    time: '1–2 Weekends',
+    budget: '$120 – $220',
+    dimensions: '36" W × 12" D × 48" H (6 Sliding Trays)',
+    image: 'images/sliding-hardware-organizer-cabinet.jpg',
+    pinImage: 'images/sliding-hardware-organizer-cabinet.jpg',
+    excerpt: 'Compact 36" W × 12" D × 48" H workshop cabinet featuring 6 full-extension sliding trays, clear organizer bins, and labeled compartments for screws, bolts, and nails.',
+    keywords: 'sliding hardware organizer cabinet, workshop storage cabinet, sliding trays, organizer bins, hardware storage, space saving workshop',
+    materials: [
+      '¾" Plywood (Sides: 2 pcs 48"×12", Top & Bottom: 2 pcs 34½"×12", Back: 1 pc 34½"×46½", Sliding Trays: 6 pcs 32"×9", Doors: 35"×47" set)',
+      'Drawer Slides (Full-Extension, 6 Pairs)',
+      'Clear Organizer Boxes (Multiple Sizes) & Printed Labels',
+      'Cabinet Hinges (2–3 Pairs) & Cabinet Handles (2)',
+      'Wood Screws & Wood Glue'
+    ],
+    tools: [
+      'Table saw or circular saw with rip guide',
+      'Cordless drill & driver bits',
+      'Measuring tape, carpenter square & clamps',
+      'Sander and drawer-slide mounting spacer'
+    ],
+    steps: [
+      'Build the cabinet carcass (sides, top, bottom, back).',
+      'Install full-extension drawer slides (6 pairs).',
+      'Build sliding trays (32" × 9") with dividers.',
+      'Add clear organizer bins and label each section.',
+      'Attach the front doors with hinges and handles.',
+      'Final assembly (test slides, alignment, and smooth operation).'
+    ]
+  },
 
   // ==========================================
   // 2. DIY FURNITURE
