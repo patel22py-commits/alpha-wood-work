@@ -724,6 +724,40 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'handmade-wooden-christmas-miniature-house',
+    title: 'DIY Handmade Wooden Christmas Miniature House',
+    category: 'Beginner Projects',
+    categorySlug: 'diy-handmade-wooden-christmas-miniature-house.html',
+    difficulty: 'Beginner Friendly',
+    time: '1 Weekend',
+    budget: '$25 – $55',
+    dimensions: '50 × 35 cm Base | 45 cm Total Height',
+    image: 'images/diy-handmade-wooden-christmas-miniature-house.jpg',
+    pinImage: 'images/diy-handmade-wooden-christmas-miniature-house.jpg',
+    excerpt: 'Rustic handmade wooden Christmas miniature house with balsa wall panels, 100 roof shingles, chimney, side porch, mini lantern, and Christmas wreath for village displays.',
+    keywords: 'wooden christmas miniature house, christmas village house, holiday woodworking gift, miniature house diy, balsa wood christmas cabin, beginner woodworking',
+    materials: [
+      '2×4 lumber for framing – 4 pcs & Balsa wood sheets – 6 pcs',
+      'Miniature roof shingles – 100 pcs & Miniature doors with hinges – 4',
+      'Mini lantern – 1, Christmas wreath – 1, Brass screws – 40',
+      'Decorative moss – 1 pack, Wood glue – 1 bottle',
+      'Acrylic paint / wood stain & Clear protective finish'
+    ],
+    tools: [
+      'Scroll saw or craft/utility saw for balsa panels',
+      'Small hand drill & driver for brass screws',
+      'Craft knife, measuring tape & square',
+      'Paintbrushes & clamps'
+    ],
+    steps: [
+      'Prepare the display base (50 × 35 cm) and build internal 2×4 frame.',
+      'Attach front, back, and side walls and cut openings for windows and door.',
+      'Join the two 30 × 22 cm roof panels and glue 100 miniature shingles in an overlapping pattern.',
+      'Assemble the chimney (5 × 5 × 12 cm) and side porch (15 × 12 cm platform).',
+      'Install door, windows, mini lantern, wreath, decorative moss, mini trees, lights, and clear protective finish.'
+    ]
+  },
+  {
     id: 'space-saving-tailgate-workbench',
     title: 'DIY Foldable Tailgate Workbench',
     category: 'Space-Saving Projects',
