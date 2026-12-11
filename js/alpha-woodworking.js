@@ -790,6 +790,36 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'wooden-christmas-treat-stand',
+    title: 'DIY Wooden Christmas Treat Stand',
+    category: 'Beginner Projects',
+    categorySlug: 'diy-wooden-christmas-treat-stand.html',
+    difficulty: 'Beginner – Intermediate',
+    time: '1 Weekend',
+    budget: '$65 – $120',
+    dimensions: '120 W × 80 D × 210 cm H (4 Shelf Levels)',
+    image: 'images/diy-wooden-christmas-treat-stand.jpg',
+    pinImage: 'images/diy-wooden-christmas-treat-stand.jpg',
+    excerpt: 'Rustic A-frame 4-tier wooden Christmas market display stand perfect for showcasing cookies, cupcakes, baked goods, and handmade holiday treats.',
+    keywords: 'wooden christmas treat stand, holiday market display stand, a frame bakery display, craft fair stand diy, beginner woodworking',
+    materials: [
+      '2×4 lumber (legs & supports) – 6, 1×6 lumber (shelves) – 8, 1×8 lumber – 2',
+      'Wood screws – 60 & Wood glue – 1 bottle',
+      'LED fairy lights – 1 set, Decorative garland & Wood stain – 1 can'
+    ],
+    tools: [
+      'Miter saw or circular saw',
+      'Cordless drill & driver bits',
+      'Measuring tape, speed square & clamps'
+    ],
+    steps: [
+      'Cut four 2×4 boards to 210 cm and build two A-frame side assemblies (80 cm base depth).',
+      'Install bottom base frame, 45 cm side braces, and 90 cm rear cross supports.',
+      'Mount four shelf levels (100×45, 90×40, 90×30, and 60×20 cm) plus diagonal X-bracing.',
+      'Install LED fairy lights, garland, wood stain, and food-safe clear finish.'
+    ]
+  },
+  {
     id: 'space-saving-tailgate-workbench',
     title: 'DIY Foldable Tailgate Workbench',
     category: 'Space-Saving Projects',
