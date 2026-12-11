@@ -848,6 +848,35 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'wooden-christmas-market-stall',
+    title: 'DIY Wooden Christmas Market Stall',
+    category: 'Beginner Projects',
+    categorySlug: 'diy-wooden-christmas-market-stall.html',
+    difficulty: 'Beginner – Intermediate',
+    time: '1–2 Weekends',
+    budget: '$140 – $280',
+    dimensions: '180 W × 100 D × 210 cm H | 90 cm Counter Height',
+    image: 'images/diy-wooden-christmas-market-stall.jpg',
+    pinImage: 'images/diy-wooden-christmas-market-stall.jpg',
+    excerpt: 'Rustic farmhouse-style wooden Christmas market booth with gable roof, 90 cm serving counter, interior shelves, tiered display stand, and lanterns.',
+    keywords: 'wooden christmas market stall, holiday market booth, craft fair booth diy, seasonal pop-up booth, beginner woodworking',
+    materials: [
+      '2×4 lumber – 12, 1×6 lumber – 20, Plywood sheets – 2',
+      'Steel shelf brackets – 10, Wood screws – 150, Wood glue – 2 bottles',
+      'Decorative boughs – 2, Miniature lanterns – 2, Outdoor wood stain & Weatherproof sealant'
+    ],
+    tools: [
+      'Miter saw or circular saw',
+      'Cordless drill & driver bits',
+      'Measuring tape, speed square, level & clamps'
+    ],
+    steps: [
+      'Build the bottom frame (180 × 100 cm), install four 210 cm vertical posts, top frame, and roof gable with 6 rafters and plywood roof panels.',
+      'Construct the 90 cm front counter with folding supports, interior shelving unit (80×25×60 cm), and tiered display stand (50×25×60 cm).',
+      'Add side wall panels, trim, lanterns, Christmas boughs, and finish with outdoor stain and weatherproof sealant.'
+    ]
+  },
+  {
     id: 'space-saving-tailgate-workbench',
     title: 'DIY Foldable Tailgate Workbench',
     category: 'Space-Saving Projects',
