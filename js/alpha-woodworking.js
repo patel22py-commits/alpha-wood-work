@@ -758,6 +758,38 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'wooden-christmas-personalized-name-plaque-set',
+    title: 'DIY Wooden Christmas Personalized Name Plaque Set',
+    category: 'Beginner Projects',
+    categorySlug: 'diy-wooden-christmas-personalized-name-plaque-set.html',
+    difficulty: 'Beginner Friendly',
+    time: '1 Weekend',
+    budget: '$25 – $55',
+    dimensions: '85 × 48 × 20 cm Display Stand | 1.5 cm Thick Hardwood Plaques',
+    image: 'images/diy-wooden-christmas-personalized-name-plaque-set.jpg',
+    pinImage: 'images/diy-wooden-christmas-personalized-name-plaque-set.jpg',
+    excerpt: 'Personalized wooden Christmas name plaques with reindeer, snowflake, tree, and Santa designs displayed on an 85 cm rustic wooden stand.',
+    keywords: 'wooden christmas personalized name plaque set, family christmas sign, custom wooden name plaques, holiday woodworking gift, beginner woodworking',
+    materials: [
+      '1.5 cm thick hardwood boards / Small wood blocks – 6',
+      'Jute rope – 1 roll & Hanging hardware – 12',
+      'Holly, berries & pinecones – 1 bag',
+      'Transfer paper – 2 sheets, Sandpaper – 2 sheets, Wood glue – 1 bottle',
+      'Wood stain – 1 can & Clear coat – 1 can'
+    ],
+    tools: [
+      'Bandsaw or scroll saw for plaque shapes',
+      'Woodburner, CNC/laser, or transfer paper for lettering',
+      'Drill, driver, clamps & paintbrushes'
+    ],
+    steps: [
+      'Select 1.5 cm thick hardwood boards and mark the reindeer, snowflake, tree, Santa, and family plaque shapes.',
+      'Cut plaque shapes with a bandsaw or scroll saw and sand smooth.',
+      'Engrave family names and decorate festive accents.',
+      'Apply wood stain, attach jute rope with hanging hardware, assemble the 85 × 48 cm stand, and finish with a clear coat.'
+    ]
+  },
+  {
     id: 'space-saving-tailgate-workbench',
     title: 'DIY Foldable Tailgate Workbench',
     category: 'Space-Saving Projects',
