@@ -820,6 +820,34 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'rustic-wooden-christmas-door-hangers',
+    title: 'DIY Rustic Wooden Christmas Door Hangers',
+    category: 'Beginner Projects',
+    categorySlug: 'diy-rustic-wooden-christmas-door-hangers.html',
+    difficulty: 'Beginner Friendly',
+    time: '1 Weekend',
+    budget: '$30 – $65',
+    dimensions: '80 × 50 cm Display Area | Ø 30 cm Hangers | 40 × 35 cm Welcome Sign',
+    image: 'images/diy-rustic-wooden-christmas-door-hangers.jpg',
+    pinImage: 'images/diy-rustic-wooden-christmas-door-hangers.jpg',
+    excerpt: '3-piece rustic farmhouse wooden Christmas door hanger collection featuring a Christmas tree, snowman & reindeer round hangers, and a Welcome porch sign.',
+    keywords: 'rustic wooden christmas door hangers, christmas welcome porch sign, farmhouse holiday decor, scroll saw hangers, beginner woodworking',
+    materials: [
+      '½" Plywood sheets – 4, Thin natural branches – 6, Small wood screws – 18',
+      'Acrylic paints & brushes – 1 set, Craft wire – 2 m, Festive ribbon – 1 roll',
+      'Pinecones, berries, hanging rope & Clear protective finish'
+    ],
+    tools: [
+      'Scroll saw or jigsaw for tree and round blanks',
+      'Sander, cordless drill & paintbrushes'
+    ],
+    steps: [
+      'Select ½-inch plywood sheets, mark, and cut the Christmas tree (30×35 cm), circular hangers (Ø 30 cm), and Welcome sign (40×25 cm).',
+      'Sand all edges smooth, paint festive details, and add Welcome lettering.',
+      'Attach pinecones, berries, ribbons, jute hanging rope, Welcome sign side supports, and apply a clear protective finish.'
+    ]
+  },
+  {
     id: 'space-saving-tailgate-workbench',
     title: 'DIY Foldable Tailgate Workbench',
     category: 'Space-Saving Projects',
