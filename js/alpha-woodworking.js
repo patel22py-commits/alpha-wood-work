@@ -1207,6 +1207,35 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'drill-press-precision-storage-cabinet',
+    title: 'DIY Drill Press Precision Storage Cabinet',
+    category: 'DIY Furniture',
+    categorySlug: 'diy-drill-press-precision-storage-cabinet.html',
+    difficulty: 'Beginner – Intermediate',
+    time: '1 Weekend',
+    budget: '$150 – $260',
+    dimensions: '30" W × 20" D × 48" H (4 Drawers)',
+    image: 'images/diy-drill-press-precision-storage-cabinet.jpg',
+    pinImage: 'images/diy-drill-press-precision-storage-cabinet.jpg',
+    excerpt: 'Compact 30" × 20" × 48" workshop storage cabinet with four full-extension divided drawers, two drill bit-holder panels, and organized chuck compartments.',
+    keywords: 'drill press storage cabinet, drill bit organizer, precision tool cabinet, workshop drawers, diy furniture',
+    materials: [
+      '¾" Plywood (Sides: 2 pcs 48"×20", Top & Bottom: 2 pcs 28½"×20", Back: 28½"×46½", Drawers: 4 pcs 26"×15", Bit Panels: 2 pcs 26"×10")',
+      'Drawer Slides (4 Pairs Full-Extension), 4 Drawer Pulls & Cabinet Hinges (2–4)',
+      'Wood Screws (1¼"–2"), Wood Glue & Sandpaper / Wood Finish'
+    ],
+    tools: [
+      'Circular saw or table saw',
+      'Drill press & cordless drill/driver',
+      'Clamps, measuring tape, square & level'
+    ],
+    steps: [
+      'Build the cabinet carcass (48"×20" sides, 28½"×20" top & bottom, 28½"×46½" back) and verify square.',
+      'Build four drawer boxes (26"×15"), make two bit-holder panels (26"×10"), and drill bit holes.',
+      'Install four pairs of drawer slides, fit drawers with custom dividers, and mount bit panels and pulls.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
