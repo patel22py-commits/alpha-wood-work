@@ -1178,6 +1178,35 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'downdraft-sanding-table',
+    title: 'DIY Downdraft Sanding Table',
+    category: 'DIY Furniture',
+    categorySlug: 'diy-downdraft-sanding-table.html',
+    difficulty: 'Intermediate',
+    time: '1 Weekend',
+    budget: '$140 – $240',
+    dimensions: '36" W × 24" D × 36" H (4" Dust Port)',
+    image: 'images/diy-downdraft-sanding-table.jpg',
+    pinImage: 'images/diy-downdraft-sanding-table.jpg',
+    excerpt: 'Mobile 36" × 24" × 36" downdraft sanding workstation with perforated ¾" plywood worktop, 3 internal airflow baffles, 4" dust port, and locking casters.',
+    keywords: 'downdraft sanding table, sanding dust collection, perforated workbench, workshop dust control, diy furniture',
+    materials: [
+      '¾" Plywood (Top: 36"×24", Sides: 2 pcs 34½"×22½", Bottom: 33"×22½", Back: 33"×34½", Internal Baffles: 3 pcs)',
+      '4" Dust Port with Flange & 4 Locking Casters',
+      'Wood Screws (1¼"–2"), Wood Glue & Dust Collector Hose (4")'
+    ],
+    tools: [
+      'Circular saw or table saw',
+      'Cordless drill & 3/8"–1/2" drill bits for perforated top',
+      'Jigsaw for 4" dust port cutout, measuring tape & clamps'
+    ],
+    steps: [
+      'Build the base (33" × 22½"), attach side panels (34½" × 22½"), and install back panel (33" × 34½").',
+      'Add three angled internal baffles and prepare the perforated top (36" × 24", 2" hole spacing).',
+      'Install the 4" dust port flange, attach locking casters, and test dust extraction airflow.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
