@@ -1149,6 +1149,35 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'table-saw-outfeed-and-assembly-table',
+    title: 'DIY Table Saw Outfeed & Assembly Table',
+    category: 'DIY Furniture',
+    categorySlug: 'diy-table-saw-outfeed-and-assembly-table.html',
+    difficulty: 'Intermediate',
+    time: '1–2 Weekends',
+    budget: '$180 – $340',
+    dimensions: '60" W × 48" D × 36" H (Outfeed & Assembly Workbench)',
+    image: 'images/diy-table-saw-outfeed-and-assembly-table.jpg',
+    pinImage: 'images/diy-table-saw-outfeed-and-assembly-table.jpg',
+    excerpt: 'Spacious 60" × 48" × 36" table saw outfeed and assembly workbench with built-in storage dividers, sheet-goods rack, hardwood edging, and leveling feet.',
+    keywords: 'table saw outfeed table, assembly workbench, diy workbench plans, workshop storage cabinet, diy furniture',
+    materials: [
+      '¾" Plywood (Top: 60"×48", Sides: 2 pcs 34½"×46½", Bottom Shelf: 57"×43½", Dividers: 2 pcs 34½"×43½")',
+      '2×4 Lumber (Reinforced Base & Cut-to-Fit Rear Support)',
+      'Hardwood Edging, Adjustable Leveling Feet & Cabinet Screws (1¼"–2½")'
+    ],
+    tools: [
+      'Table saw or circular saw with guide',
+      'Cordless drill & driver bits',
+      'Measuring tape, carpenter square & clamps'
+    ],
+    steps: [
+      'Build the reinforced base using 2×4 lumber and install the bottom shelf (57" × 43½").',
+      'Add vertical dividers (34½" × 43½") and rear 2×4 support for compartments and sheet-goods storage.',
+      'Attach the 60" × 48" plywood top with hardwood edging, set outfeed height, and mount leveling feet.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
