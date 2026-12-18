@@ -1236,6 +1236,34 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'stylish-home-decor-finds',
+    title: '6 Stylish Home Decor Finds for a Cozy, Modern Home',
+    category: 'Home Decor',
+    categorySlug: '6-stylish-home-decor-finds.html',
+    difficulty: 'Decor Guide',
+    time: '5 Min Read',
+    budget: '$15 – $80',
+    dimensions: 'Multi-Room Picks',
+    image: 'images/home-decor/product-5.jpg',
+    pinImage: 'images/home-decor/product-5.jpg',
+    excerpt: 'Explore six home decor finds, from minimalist shelf accents and floating wall shelves to entryway storage, shelf floor lighting, a wooden plant terrarium, and ceramic vases.',
+    keywords: 'home decor, bookshelf thinker statue, floating shelves, entryway key holder, floor lamp shelves, plant terrarium wooden stand, ceramic vase set',
+    materials: [
+      'Bookshelf Decor Thinker Statue & Zormon Heart-Shaped Ceramic Vase Set',
+      'RICHER HOUSE 5-Set Floating Shelves & WIPHANY Entryway Key Holder',
+      'Gupuzm Floor Lamp with Shelves & XXXFLOWER Wooden Stand Plant Terrarium'
+    ],
+    tools: [
+      'Stud finder & level for wall shelves and key holder',
+      'Screwdriver or drill for mounting hardware'
+    ],
+    steps: [
+      'Style bookshelves and tabletops with sculptural pieces and botanical glass stands.',
+      'Mount floating picture ledges and entryway racks cleanly at eye level.',
+      'Layer warm ambient corner lighting using the three-shelf floor lamp.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
