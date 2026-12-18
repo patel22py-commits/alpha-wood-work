@@ -1264,6 +1264,34 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'cozy-home-finds-warm-lighting',
+    title: '5 Cozy Home Finds for Warm Lighting and Comfort',
+    category: 'Home Decor',
+    categorySlug: '5-cozy-home-finds-warm-lighting.html',
+    difficulty: 'Decor Guide',
+    time: '4 Min Read',
+    budget: '$10 – $45',
+    dimensions: 'Cozy Room Accents',
+    image: 'images/cozy-lighting/product-4.jpg',
+    pinImage: 'images/cozy-lighting/product-4.jpg',
+    excerpt: 'Explore five cozy home finds: a sunset projector lamp, warm copper-wire fairy lights, a plush faux-fur throw, an adjustable candle warmer lamp, and a rechargeable shower light.',
+    keywords: 'cozy home finds, warm lighting, sunset lamp projector, fairy lights, faux fur throw blanket, candle warmer lamp, waterproof shower lamp',
+    materials: [
+      'LEKEONE Sunset Lamp Projector & Ariceleo Warm White Fairy Lights',
+      'Serenhom Faux Fur Throw Blanket (50 × 60 in)',
+      'MRSZIRUI Candle Warmer Lamp & Govexila Waterproof Shower Lamp'
+    ],
+    tools: [
+      'Standard outlets or rechargeable USB/battery setup',
+      'Warm-glow dimmer & timer controls'
+    ],
+    steps: [
+      'Layer ambient glow with the candle warmer lamp and 16-color sunset projector.',
+      'Drape copper-wire fairy lights around shelves and floral centerpieces.',
+      'Add soft plush comfort with the 50×60 faux-fur throw blanket.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
