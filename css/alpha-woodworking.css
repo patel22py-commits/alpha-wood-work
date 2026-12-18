@@ -256,19 +256,20 @@ p {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1rem;
   list-style: none;
 }
 
 .nav-links a {
   color: var(--color-text);
-  font-size: 0.9375rem;
+  font-size: 0.9rem;
   font-weight: 600;
   padding: 0.5rem 0.25rem;
   position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
+  white-space: nowrap;
 }
 
 .nav-links a:hover,
@@ -2207,8 +2208,8 @@ textarea.form-control {
 /* Category Grid on Homepage */
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
 }
 
 /* Featured Project Card (Picnic Table, Murphy Workbench, Floating Shelf) */
@@ -2560,8 +2561,27 @@ textarea.form-control {
    COMPREHENSIVE RESPONSIVE BREAKPOINTS
    ========================================================================== */
 
+/* Tablet Landscape & Medium Desktops (<= 1180px) */
+@media (max-width: 1180px) {
+  .nav-links {
+    gap: 0.65rem;
+  }
+
+  .nav-links a {
+    font-size: 0.85rem;
+  }
+}
+
 /* Tablet Landscape & Medium Desktops (<= 1024px) */
 @media (max-width: 1024px) {
+  .nav-links, .btn-search-trigger kbd {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
