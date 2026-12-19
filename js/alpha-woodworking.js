@@ -1292,6 +1292,34 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'stylish-candle-warmer-lamps',
+    title: '5 Stylish Candle Warmer Lamps for a Cozy Home',
+    category: 'Home Decor',
+    categorySlug: '5-stylish-candle-warmer-lamps.html',
+    difficulty: 'Decor Guide',
+    time: '4 Min Read',
+    budget: '$20 – $50',
+    dimensions: 'Height Adjustable',
+    image: 'images/candle-warmer-lamps/product-1.jpg',
+    pinImage: 'images/candle-warmer-lamps/product-1.jpg',
+    excerpt: 'Explore five candle warmer lamps with timers, dimmers, adjustable heights, and decorative designs for cozy home decor and gifts.',
+    keywords: 'candle warmer lamp, seenlast, mrszirui, candeldo, epima, bingyouth, timer dimmer jar candle lamp, home decor',
+    materials: [
+      'seenlast & MRSZIRUI Adjustable Candle Warmer Lamps',
+      'Candeldo Black Ribbed Shade Candle Warmer Lamp',
+      'EPIMA Five-Brightness & Bingyouth Gift-Box Candle Warmers'
+    ],
+    tools: [
+      'Compatible jar candles',
+      'Built-in timer, auto-off & dimmer settings'
+    ],
+    steps: [
+      'Position your jar candle directly under the adjustable warmer shade.',
+      'Select your preferred brightness level and 2/4/8-hour timer setting.',
+      'Follow manufacturer instructions and avoid leaving warmers unattended.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
