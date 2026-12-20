@@ -1320,6 +1320,34 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'smart-home-finds-everyday-organization',
+    title: '7 Smart Home Finds to Make Everyday Organization Easier',
+    category: 'Home Decor',
+    categorySlug: '7-smart-home-finds-everyday-organization.html',
+    difficulty: 'Organization Guide',
+    time: '5 Min Read',
+    budget: '$15 – $45',
+    dimensions: 'Multi-Room Organization',
+    image: 'images/home-organization/product-3.jpg',
+    pinImage: 'images/home-organization/product-3.jpg',
+    excerpt: 'Explore seven practical home finds for bathroom comfort, shower storage, kitchen prep, garage organization and tidy drawers.',
+    keywords: 'home organization, bathroom rug, adhesive shower caddy, bamboo cutting boards, garage hooks, stackable drawers, drawer organizers, mixing bowls',
+    materials: [
+      'OLANLY Chenille Bathroom Rug & EUDELE Adhesive Shower Caddy (5-Pack)',
+      'Astercook Bamboo Cutting Boards & Umite Chef Mixing Bowls (26-Piece)',
+      'KOFANI Garage Hooks (16-Pack) & Vtopmart Clear Drawers / Organizers'
+    ],
+    tools: [
+      'Measure shelf & drawer interior dimensions before arranging',
+      'Wall fasteners suitable for garage studs or drywall'
+    ],
+    steps: [
+      'Group pantry, vanity, and bathroom items inside clear stackable drawers and bins.',
+      'Mount no-drill shower caddies and wall garage hooks on clean, compatible surfaces.',
+      'Organize kitchen prep with standing bamboo cutting boards and nested mixing bowls.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
