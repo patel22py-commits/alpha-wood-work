@@ -1348,6 +1348,34 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'clever-garage-home-organization-finds',
+    title: '5 Clever Garage & Home Organization Finds Worth Checking Out',
+    category: 'Home Decor',
+    categorySlug: '5-clever-garage-home-organization-finds.html',
+    difficulty: 'Storage Guide',
+    time: '4 Min Read',
+    budget: '$15 – $70',
+    dimensions: 'Garage & Home Storage',
+    image: 'images/garage-organization/product-1.jpg',
+    pinImage: 'images/garage-organization/product-1.jpg',
+    excerpt: 'Explore five practical organization finds for DIY projects, cleaning tools, garage shelving, drawers, and household storage.',
+    keywords: 'garage organization, magnetic wristband, broom and mop holder, steel wire shelving unit, clear drawer organizers, collapsible fabric storage bins',
+    materials: [
+      'RAK Magnetic Wristband for Tools & Amazon Basics Wall-Mount Broom Holder',
+      'Amazon Basics 5-Shelf Steel Wire Shelving Unit (36 × 14 × 72 in)',
+      'Vtopmart 25-Pack Clear Drawer Organizers & Amazon Basics Fabric Storage Bins (6-Pack)'
+    ],
+    tools: [
+      'Stud finder, level & mounting hardware for wall broom holder',
+      'Tape measure for shelving and drawer bin sizing'
+    ],
+    steps: [
+      'Keep screws, nails, and drill bits within arm’s reach with the 10-magnet wristband.',
+      'Mount the broom/mop holder securely and assemble wire shelving on a level surface.',
+      'Sort drawers and shelves cleanly using clear non-slip organizers and collapsible fabric bins.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
