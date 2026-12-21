@@ -1376,6 +1376,34 @@ const ALPHA_PROJECTS_DATA = [
     ]
   },
   {
+    id: 'stylish-floating-shelves-home-decor',
+    title: '8 Stylish Floating Shelves to Organize and Decorate Your Home',
+    category: 'Home Decor',
+    categorySlug: '8-stylish-floating-shelves-home-decor.html',
+    difficulty: 'Shelf & Install Guide',
+    time: '6 Min Read',
+    budget: '$15 – $45',
+    dimensions: '15" to 22.5" Wall Shelves',
+    image: 'images/floating-shelves/shelf-1.jpg',
+    pinImage: 'images/floating-shelves/shelf-1.jpg',
+    excerpt: 'Explore 8 floating shelf ideas for living rooms, bedrooms, bathrooms and small spaces, including black wood, brown wood, corner and clear acrylic shelves.',
+    keywords: 'floating shelves, wall shelves, BAYKA, upsimples, clear acrylic wall shelves, corner floating shelves, stick on bedside shelf, home decor',
+    materials: [
+      'BAYKA Black & Brown Wood Floating Shelf Sets (15.7"–22.5")',
+      'upsimples Clear Acrylic Wall Shelves & Collectible Ledges',
+      'ROMGUAR CRAFT Corner Floating Shelves & WALfuyao Stick-On Bedside Shelf'
+    ],
+    tools: [
+      'Spirit level, measuring tape & pencil',
+      'Stud finder & wall-appropriate anchors / mounting hardware'
+    ],
+    steps: [
+      'Measure wall width, check wall construction, and locate studs or rated anchors.',
+      'Mock up the layout with paper templates, level carefully, and drill safely.',
+      'Follow manufacturer weight limits and distribute items evenly.'
+    ]
+  },
+  {
     id: 'modern-firewood-storage-rack',
     title: 'DIY Modern Firewood Storage Rack',
     category: '16,000 Woodworking Plan',
