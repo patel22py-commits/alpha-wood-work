@@ -1440,6 +1440,34 @@ const ALPHA_PROJECTS_DATA = [
       'Build the Sloped Roof: Add five 28" rafters, roof trim, and 72" × 32" metal roof panel.',
       'Finish & Enjoy: Apply weather-resistant sealer and load your firewood!'
     ]
+  },
+  {
+    id: 'teds-woodworking-find-your-next-diy-project',
+    title: "Ted's Woodworking – Find Your Next DIY Project",
+    category: '16,000 Woodworking Plan',
+    categorySlug: 'teds-woodworking-find-your-next-diy-project.html',
+    difficulty: 'All Skill Levels',
+    time: 'Project Guide',
+    budget: 'Multi-Project Plans',
+    dimensions: '16,000+ Project Blueprints',
+    image: 'images/teds-woodworking/teds-woodworking-overview.webp',
+    pinImage: 'images/teds-woodworking/teds-woodworking-overview.webp',
+    excerpt: 'Explore woodworking project ideas, plans, furniture builds, outdoor projects, storage solutions and workshop inspiration with Ted’s Woodworking.',
+    keywords: 'teds woodworking, 16000 woodworking plans, furniture plans, storage organization, outdoor garden builds, exploded woodworking plan, workshop projects',
+    materials: [
+      'Furniture, Storage & Organization, Outdoor & Garden Categories',
+      'Buildings & Shelters, Home Décor & Workshop Projects',
+      'Exploded project drawings & visual assembly references'
+    ],
+    tools: [
+      'Choose projects tailored to your available tools & workshop space',
+      'Tape measure, saw, drill, clamps & standard shop safety gear'
+    ],
+    steps: [
+      'Browse across woodworking categories to find a build matching your space and tools.',
+      'Review exploded project drawings and assembly details before cutting lumber.',
+      'Check the official offer page for full access details, pricing & plan terms.'
+    ]
   }
 
 ];
