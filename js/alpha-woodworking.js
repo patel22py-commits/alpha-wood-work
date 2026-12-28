@@ -1497,6 +1497,35 @@ const ALPHA_PROJECTS_DATA = [
       'Install top panel, middle shelf, 4-slot drill rack, and 1×2 side braces.',
       'Sand, finish, mount securely on garage wall studs, and organize chargers & drills.'
     ]
+  },
+  {
+    id: 'diy-flip-top-tool-cart-plans',
+    title: 'DIY Flip-Top Tool Cart Plans | Two Tools in One Mobile Woodworking Station – Planer & Sander',
+    category: '16,000 Woodworking Plan',
+    categorySlug: 'diy-flip-top-tool-cart-plans.html',
+    difficulty: 'Intermediate',
+    time: '1 Weekend',
+    budget: '$140 – $230',
+    dimensions: '28" W × 24" D × 34" H',
+    image: 'images/diy-flip-top-tool-cart.jpg',
+    pinImage: 'images/diy-flip-top-tool-cart.jpg',
+    excerpt: 'Mobile 28" × 24" × 34" flip-top woodworking cart housing both a thickness planer and belt/disc sander, with gas struts, 2 drawers, side shelves, and 4 locking casters.',
+    keywords: 'flip top tool cart plans, planer sander stand, two tools in one cart, mobile woodworking station, teds woodworking 16000 plans',
+    materials: [
+      '¾" Plywood (Top Panels: 2× 28"×24", Sides: 2× 34"×24", Back: 31½"×24", Bottom: 28"×24", Drawer Boxes & 20"×9" Side Shelves)',
+      '1×2 Lumber Support Cleats (4 pcs – 24" × 1½")',
+      'Heavy-Duty Hinges (2–3), Gas Struts (2), Drawer Slides (2 Sets), 4 Locking Casters & Wood Screws/Glue'
+    ],
+    tools: [
+      'Circular saw or table saw',
+      'Cordless drill / driver',
+      'Clamps, measuring tape & spirit level'
+    ],
+    steps: [
+      'Cut all ¾" plywood parts per the 10-part cut list and assemble the main cart frame.',
+      'Add side shelves, drawer support cleats, two front drawers with slides, and the hinged flip-top with gas struts.',
+      'Sand, finish, install four locking casters, and mount your planer and sander!'
+    ]
   }
 
 ];
