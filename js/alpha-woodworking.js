@@ -1468,6 +1468,35 @@ const ALPHA_PROJECTS_DATA = [
       'Review exploded project drawings and assembly details before cutting lumber.',
       'Check the official offer page for full access details, pricing & plan terms.'
     ]
+  },
+  {
+    id: 'diy-drill-charging-station-plans',
+    title: 'DIY Drill Charging Station Plans | Wooden Power Tool & Battery Organizer for Garage Workshops',
+    category: '16,000 Woodworking Plan',
+    categorySlug: 'diy-drill-charging-station-plans.html',
+    difficulty: 'Easy DIY Build',
+    time: '1 Afternoon',
+    budget: '$45 – $85',
+    dimensions: '36" W × 24" H × 10" D',
+    image: 'images/diy-drill-charging-station.jpg',
+    pinImage: 'images/diy-drill-charging-station.jpg',
+    excerpt: 'Keep your cordless drills, batteries, chargers, and fasteners charged and organized in one wall-mounted 36" × 24" × 10" wooden organizer with cut list and 6 build steps.',
+    keywords: 'drill charging station plans, wooden power tool organizer, battery charging shelf, garage workshop drill rack, teds woodworking 16000 plans',
+    materials: [
+      '¾" Plywood (Top: 36"×10", Middle: 36"×7½", Bottom Drill Rack: 36"×10", Back: 36"×24", Sides: 2× 24"×10", Dividers: 4× 7"×10")',
+      '1×2 Lumber Shelf Support Cleats (2 pcs – 36" × 1½") & Braces',
+      'Wood Screws (1¼"–2"), Wood Glue, Power Strip & Clear Storage Bins'
+    ],
+    tools: [
+      'Cordless drill / driver',
+      'Jigsaw (for 2¾" × 2" drill slots)',
+      'Tape measure, level & circular saw'
+    ],
+    steps: [
+      'Cut all ¾" plywood parts per cut list and attach side panels to back panel.',
+      'Install top panel, middle shelf, 4-slot drill rack, and 1×2 side braces.',
+      'Sand, finish, mount securely on garage wall studs, and organize chargers & drills.'
+    ]
   }
 
 ];
