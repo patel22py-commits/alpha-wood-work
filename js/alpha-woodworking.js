@@ -1526,6 +1526,35 @@ const ALPHA_PROJECTS_DATA = [
       'Add side shelves, drawer support cleats, two front drawers with slides, and the hinged flip-top with gas struts.',
       'Sand, finish, install four locking casters, and mount your planer and sander!'
     ]
+  },
+  {
+    id: 'diy-shoe-storage-bench-plans',
+    title: 'DIY Shoe Storage Bench Plans | Entryway Shoe Organizer with Built-In Seating – Before & After Makeover',
+    category: '16,000 Woodworking Plan',
+    categorySlug: 'diy-shoe-storage-bench-plans.html',
+    difficulty: 'Intermediate',
+    time: '1 Weekend',
+    budget: '$65 – $120',
+    dimensions: '48" W × 18" H × 14" D',
+    image: 'images/diy-shoe-storage-bench.jpg',
+    pinImage: 'images/diy-shoe-storage-bench.jpg',
+    excerpt: 'Entryway 48" × 18" × 14" shoe storage bench featuring 8 shoe cubbies, comfortable 2–3" cushioned seat, farmhouse X-brace sides, 6-part plywood cut list, and 6 steps.',
+    keywords: 'shoe storage bench plans, entryway shoe organizer, built in seating bench, farmhouse bench makeover, teds woodworking 16000 plans',
+    materials: [
+      '¾" Plywood (Top & Bottom: 2× 48"×14", Sides: 2× 18"×14", Vertical Dividers: 3× 16.5"×14", Middle Shelf: 45"×14", Optional Back: 48"×16.5")',
+      'Seat Cushion (48" × 14" × 2–3" foam with washable cover)',
+      'Wood Screws (1¼"–1¾") & Wood Glue'
+    ],
+    tools: [
+      'Circular saw',
+      'Cordless drill / driver',
+      'Sander, measuring tape & square'
+    ],
+    steps: [
+      'Cut all ¾" plywood parts per the cut list and assemble bottom and side panels.',
+      'Install three vertical dividers, middle shelf, optional back, and stained top panel.',
+      'Sand smooth, finish or paint, add the 2–3" foam seat cushion, and organize your entryway!'
+    ]
   }
 
 ];
